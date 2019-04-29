@@ -4,7 +4,9 @@ Welcome to the docs wiki!
 
 This section provides guidelines for writing Ligato docs.
 
-### Main Sections
+### Sections
+
+This provides information what to put in sections.
 
 **Introduction**
 - provides introduction for new users
@@ -32,3 +34,11 @@ This section provides guidelines for writing Ligato docs.
 
 **Troubleshooting**
 - provides information for troubleshooting something in Ligato
+
+### Naming
+
+This provides list of correct naming for anything mentioned in docs.
+
+- Ligato
+- ETCD
+- Kafka
