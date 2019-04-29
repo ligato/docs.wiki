@@ -9,7 +9,7 @@ This section provides guidelines for writing Ligato docs.
 This provides information what to put in sections.
 
 **Introduction**
-- provides introduction for new users
+- provides introduction to Ligato and its projects
 - should be kept at very high-level
 
 **User Guide**
