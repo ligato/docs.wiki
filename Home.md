@@ -1,12 +1,20 @@
-Welcome to the docs wiki!
+**Table of Contents**
+- [Structure](#structure)
+- [Naming](#naming)
 
-## Guidelines
-
-This section provides guidelines for writing Ligato docs.
+## Structure
+This section provides guidelines about structure for docs. What sections we have and what goes into each one.
 
 ### Sections
 
-This provides information what to put in sections.
+- Introduction
+- User Guide
+- Tutorials
+- Plugins
+- Developer Guide
+- Testing
+- Tools
+- Troubleshooting
 
 **Introduction**
 - provides introduction to Ligato and its projects
@@ -37,7 +45,6 @@ This provides information what to put in sections.
 - provides information for troubleshooting something in Ligato
 
 ### Naming
-
 This provides list of correct naming for anything mentioned in docs.
 
 - Ligato
