@@ -14,7 +14,8 @@ This provides information what to put in sections.
 
 **User Guide**
 - provides information for users; those that use Ligato as-is (vanilla Agent)
-- should NOT contain code
+- should NOT contain code related to customizing Agent
+- might contain code related to clients that use Ligato
 
 **Tutorials**
 - provides various tutorials for developers
