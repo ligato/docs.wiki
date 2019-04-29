@@ -44,7 +44,7 @@ This section provides guidelines about structure for docs. What sections we have
 **Troubleshooting**
 - provides information for troubleshooting something in Ligato
 
-### Naming
+## Naming
 This provides list of correct naming for anything mentioned in docs.
 
 - Ligato
