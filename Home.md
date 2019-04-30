@@ -47,6 +47,8 @@ This section provides guidelines about structure for docs. What sections we have
 ## Naming
 This provides list of correct naming for anything mentioned in docs.
 
+- VPP-Agent
+- CN-Infra
 - Ligato
 - ETCD
 - Kafka
